@@ -36,7 +36,7 @@
                 'telegramPhoneHint' => 'ቁጥርዎን ለመቀየር በቴሌግራም የራስዎን የስልክ እውቂያ መጀመሪያ ያረጋግጡ።',
                 'smsUnavailable' => 'የኤስኤምኤስ ማረጋገጫ አሁን አልተዋቀረም።',
                 'telegramVerify' => 'ቁጥርዎን ለመቀየር የቴሌግራም እውቂያዎን ያረጋግጡ',
-                'telegramShare' => 'የራስዎን ስልክ እውቂያ ለ5Santim ቦት ያጋሩ። ሲረጋገጥ ይህ ገጽ ይዘምናል።',
+                'telegramShare' => 'የራስዎን ስልክ እውቂያ ለYeneBid ቦት ያጋሩ። ሲረጋገጥ ይህ ገጽ ይዘምናል።',
                 'telegramRequired' => 'ስልክ ቁጥርን ለማረጋገጥ ከዚህ መገለጫ ጋር የተገናኘው የቴሌግራም መለያ ያስፈልጋል። መለያውን ማግኘት ካልቻሉ ድጋፍን ያነጋግሩ።',
                 'codeLabel' => 'የ6 አሃዝ ማረጋገጫ ኮድ',
                 'codeHint' => 'ኮዱ በመለያዎ ላይ በተዋቀረው የማረጋገጫ ዘዴ ይላካል።',
@@ -71,7 +71,7 @@
                 'telegramPhoneHint' => 'Your number can only be changed after verifying your own Telegram contact.',
                 'smsUnavailable' => 'SMS phone verification is not configured right now.',
                 'telegramVerify' => 'Verify Telegram contact to change number',
-                'telegramShare' => 'Share your own phone contact with the 5Santim bot. This page will update when it is verified.',
+                'telegramShare' => 'Share your own phone contact with the YeneBid bot. This page will update when it is verified.',
                 'telegramRequired' => 'Phone verification needs the Telegram account linked to this profile. Contact support if you cannot access it.',
                 'codeLabel' => 'Six-digit verification code',
                 'codeHint' => 'Code delivery follows your account’s configured verification method.',
@@ -243,7 +243,7 @@
                             {{ $am ? 'ቁጥርዎን ለመቀየር የቴሌግራም እውቂያዎን ያረጋግጡ' : 'Verify Telegram contact to change number' }}
                         </button>
                         <p x-show="telegramPolling" class="mt-2 text-xs text-ink/55" role="status" aria-live="polite">
-                            {{ $am ? 'የራስዎን ስልክ እውቂያ ለ5Santim ቦት ያጋሩ። ሲረጋገጥ ይህ ገጽ ይዘምናል።' : 'Share your own phone contact with the 5Santim bot. This page will update when it is verified.' }}
+                            {{ $am ? 'የራስዎን ስልክ እውቂያ ለYeneBid ቦት ያጋሩ። ሲረጋገጥ ይህ ገጽ ይዘምናል።' : 'Share your own phone contact with the YeneBid bot. This page will update when it is verified.' }}
                         </p>
                     @elseif (! $smsOtpEnabled && blank($user->telegram_id))
                         <p class="mt-3 rounded-2xl bg-amber-50 px-3.5 py-3 text-xs leading-relaxed text-amber-900">

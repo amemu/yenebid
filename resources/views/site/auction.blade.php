@@ -620,7 +620,7 @@
                                             <div>
                                                 <label class="label" for="direct-entry-fee">Amount to credit (ETB)</label>
                                                 <input id="direct-entry-fee" class="field" type="number" step="0.01" :value="directFeeTotal.toFixed(2)" readonly aria-readonly="true">
-                                                <p class="mt-1 text-xs text-ink/50">Participation fee paid directly to 5Santim. This payment does not add funds to your wallet.</p>
+                                                <p class="mt-1 text-xs text-ink/50">Participation fee paid directly to YeneBid. This payment does not add funds to your wallet.</p>
                                             </div>
                                              <p class="rounded-2xl bg-paper p-4 text-sm text-ink/65">Selected wallet: <strong x-text="selectedInstitution?.name"></strong> · <strong x-text="paymentTypeLabel(selectedPaymentType)"></strong></p>
                                             <label class="label" for="direct-phone">Mobile number for this wallet</label>

@@ -38,10 +38,7 @@ class AccountReceivingNoteController extends Controller
             404,
         );
 
-        $logoPath = public_path('images/brand/5santim-logo-reversed-400w.png');
-        $logoDataUri = is_file($logoPath)
-            ? 'data:image/png;base64,'.base64_encode((string) file_get_contents($logoPath))
-            : null;
+        $logoDataUri = null;
 
         $itemImageDataUri = null;
         $itemImage = $auction->primaryImage();
@@ -87,7 +84,7 @@ class AccountReceivingNoteController extends Controller
         }
 
         $bid = $auctionResult->winningBid;
-        $qrPayload = "5Santim pickup verification\n"
+        $qrPayload = "YeneBid pickup verification\n"
             .'Item ID: '.$auction->reference.' ('.$auction->id.")\n"
             .'Winning Bid ID: '.$bid->reference.' ('.$bid->id.")";
         if (extension_loaded('gd') && function_exists('imagecreatetruecolor')) {

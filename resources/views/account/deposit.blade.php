@@ -33,7 +33,7 @@
             <div class="relative z-10 flex h-full flex-col justify-end p-8 text-white">
                 <p class="kicker text-accent">Secure funding</p>
                 <h2 class="mt-2 text-3xl font-extrabold">Verified deposits only.</h2>
-                <p class="mt-2 text-sm text-indigo-100">Frontend success messages never credit your balance. 5Santim waits for server verification.</p>
+                <p class="mt-2 text-sm text-indigo-100">Frontend success messages never credit your balance. YeneBid waits for server verification.</p>
             </div>
         </div>
     </div>

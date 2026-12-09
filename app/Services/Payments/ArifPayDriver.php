@@ -77,7 +77,7 @@ class ArifPayDriver implements PaymentDriver
             'nonce' => $nonce,
             'amount' => (float) $payment->charged_amount,
             'items' => [[
-                'name' => (string) ($payment->payload['item_label'] ?? '5Santim wallet deposit'),
+                'name' => (string) ($payment->payload['item_label'] ?? 'YeneBid wallet deposit'),
                 'quantity' => 1,
                 'price' => (float) $payment->charged_amount,
                 'description' => 'Wallet deposit '.$payment->reference,
@@ -468,7 +468,7 @@ class ArifPayDriver implements PaymentDriver
         $amount = $transaction['amount'] ?? $data['amount'] ?? $data['totalAmount'] ?? null;
         $currency = strtoupper((string) ($data['currency'] ?? $transaction['currency'] ?? config('santim.currency', 'ETB')));
         $failureMessage = $mapped === 'failed'
-            ? 'ArifPay reports this payment as '.$status.'. Your 5Santim wallet was not credited. If your bank deducted funds, contact support with the deposit reference before retrying.'
+            ? 'ArifPay reports this payment as '.$status.'. Your YeneBid wallet was not credited. If your bank deducted funds, contact support with the deposit reference before retrying.'
             : null;
 
         return [

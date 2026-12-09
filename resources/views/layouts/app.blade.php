@@ -94,8 +94,8 @@
 
     <header class="topbar z-[60] lg:z-40">
         <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
-            <a href="{{ route('home') }}" class="flex min-w-0 items-center">
-                <img src="{{ asset('images/brand/5santim-logo-color-400w.png') }}" alt="{{ $platformName ?? '5Santim' }}" class="h-9 w-auto max-w-[180px] object-contain sm:h-10 sm:max-w-[220px]">
+            <a href="{{ route('home') }}" class="flex min-w-0 items-center" aria-label="{{ $platformName ?? 'YeneBid' }}">
+                @include('partials.brand-mark', ['variant' => 'color', 'size' => 'md'])
             </a>
 
             <nav class="hidden items-center gap-6 text-sm font-semibold text-ink/70 lg:flex">
@@ -254,7 +254,7 @@
                 <div class="pointer-events-none absolute -top-10 -right-8 h-32 w-32 rounded-full bg-accent/20 blur-2xl"></div>
                 <div class="relative flex items-start justify-between gap-3">
                     <div class="flex items-center gap-3">
-                        <img src="{{ asset('images/brand/5santim-logo-reversed-400w.png') }}" alt="5santim" class="h-9 w-auto max-w-[170px] object-contain">
+                        @include('partials.brand-mark', ['variant' => 'reversed', 'size' => 'md'])
                     </div>
                     <button type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/15" @click="closeNav()" aria-label="Close menu">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
@@ -347,8 +347,8 @@
                 x-transition:leave-end="max-h-0 -translate-y-2 opacity-0">
               <div class="bg-brand text-white">
                 <div class="px-4 pt-7 pb-6">
-                    <a href="{{ route('home') }}" class="inline-flex">
-                        <img src="{{ asset('images/brand/5santim-logo-reversed-400w.png') }}" alt="{{ $platformName ?? '5Santim' }}" class="h-9 w-auto max-w-[190px] object-contain">
+                    <a href="{{ route('home') }}" class="inline-flex" aria-label="{{ $platformName ?? 'YeneBid' }}">
+                        @include('partials.brand-mark', ['variant' => 'reversed', 'size' => 'md'])
                     </a>
                     <p class="mt-3 max-w-sm text-sm leading-relaxed text-indigo-100/80">Sealed lowest unique bid auctions with an ETB wallet. Pay the entry fee to bid; winners pay their amount at item handover.</p>
                     <div class="mt-4 flex flex-wrap gap-2">
@@ -383,7 +383,7 @@
                     </div>
                 </div>
                 <div class="border-t border-white/10 px-4 py-4 text-xs text-indigo-200/70">
-                    <p>© {{ date('Y') }} {{ $platformName ?? '5Santim' }}. All rights reserved.</p>
+                    <p>© {{ date('Y') }} {{ $platformName ?? 'YeneBid' }}. All rights reserved.</p>
                     <p class="mt-1">Payments settle in ETB · Ethiopia</p>
                 </div>
               </div>
@@ -394,8 +394,8 @@
         <div class="mx-auto max-w-6xl px-4 pt-14 pb-10">
             <div class="flex flex-col gap-10 lg:flex-row lg:items-start lg:justify-between">
                 <div class="max-w-sm">
-                    <a href="{{ route('home') }}" class="inline-flex">
-                        <img src="{{ asset('images/brand/5santim-logo-reversed-400w.png') }}" alt="5santim" class="h-11 w-auto max-w-[220px] object-contain">
+                    <a href="{{ route('home') }}" class="inline-flex" aria-label="{{ $platformName ?? 'YeneBid' }}">
+                        @include('partials.brand-mark', ['variant' => 'reversed', 'size' => 'lg'])
                     </a>
                     <p class="mt-4 text-sm leading-relaxed text-indigo-100/80">Sealed lowest unique bid auctions with an ETB wallet. Pay the entry fee to bid; winners pay their amount at item handover.</p>
                     <div class="mt-5 flex gap-2">
@@ -435,7 +435,7 @@
         </div>
         <div class="border-t border-white/10">
             <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 text-xs text-indigo-200/70">
-                <p>© {{ date('Y') }} {{ $platformName ?? '5Santim' }}. All rights reserved.</p>
+                <p>© {{ date('Y') }} {{ $platformName ?? 'YeneBid' }}. All rights reserved.</p>
                 <p>Payments settle in ETB · Ethiopia</p>
             </div>
         </div>

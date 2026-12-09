@@ -9,5 +9,5 @@ Open
 </x-mail::button>
 @endif
 
-5Santim records this notice in your account as well. A failed email does not change a completed wallet transaction.
+YeneBid records this notice in your account as well. A failed email does not change a completed wallet transaction.
 </x-mail::message>

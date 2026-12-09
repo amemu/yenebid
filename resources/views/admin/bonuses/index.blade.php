@@ -43,7 +43,7 @@
                     @if ($program->banner_path)
                         <img class="mt-4 aspect-[2/1] w-full rounded-2xl object-cover" src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url($program->banner_path) }}" alt="" loading="lazy">
                     @else
-                        <div class="mt-4 flex aspect-[2/1] items-center justify-center rounded-2xl bg-gradient-to-br from-brand to-[#5b45a0] text-2xl font-extrabold text-white">5Santim Bonus</div>
+                        <div class="mt-4 flex aspect-[2/1] items-center justify-center rounded-2xl bg-gradient-to-br from-brand to-[#5b45a0] text-2xl font-extrabold tracking-[0.08em] text-white">YENEBID</div>
                     @endif
                 </div>
 

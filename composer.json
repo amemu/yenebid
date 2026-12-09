@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "laravel/laravel",
     "type": "project",
-    "description": "5Santim lowest unique-bid auction platform.",
+    "description": "YeneBid lowest unique-bid auction platform.",
     "keywords": ["laravel", "framework", "auction", "wallet"],
     "license": "MIT",
     "require": {

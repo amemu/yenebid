@@ -11,7 +11,7 @@
         <div class="pointer-events-none absolute -bottom-24 right-[28%] h-64 w-64 rotate-12 rounded-[3rem] border border-white/10 bg-white/[.04]"></div>
         <div class="relative grid gap-8 px-6 py-10 sm:px-10 sm:py-14 lg:grid-cols-[1.25fr_.75fr] lg:items-center">
             <div>
-                <p class="text-xs font-bold tracking-[.2em] text-[#f4a032] uppercase">{{ $am ? 'የ5Santim ሽልማቶች' : '5Santim rewards' }}</p>
+                <p class="text-xs font-bold tracking-[.2em] text-[#f4a032] uppercase">{{ $am ? 'የYeneBid ሽልማቶች' : 'YeneBid rewards' }}</p>
                 <h1 class="mt-3 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">{{ $bonusPage->localized('title') }}</h1>
                 <p class="mt-4 max-w-2xl leading-relaxed text-white/80">{{ $bonusPage->localized('body') }}</p>
                 <a class="btn btn-accent mt-6" href="{{ $user ? route('wallet.index') : route('register') }}">{{ $am ? ($user ? ($bonusPage->cta_label_am ?: 'ቦርሳዎን ይክፈቱ') : 'አሁን ይመዝገቡ') : ($user ? ($bonusPage->cta_label_en ?: 'Open wallet') : 'Register now') }}</a>
@@ -50,7 +50,7 @@
                         @if ($program->banner_path)
                             <img class="aspect-[2/1] w-full object-cover" src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url($program->banner_path) }}" alt="" loading="lazy">
                         @else
-                            <div class="flex aspect-[2/1] items-center justify-center bg-gradient-to-br from-brand to-[#5b45a0] text-2xl font-extrabold text-white">5Santim</div>
+                            <div class="flex aspect-[2/1] items-center justify-center bg-gradient-to-br from-brand to-[#5b45a0] text-2xl font-extrabold text-white">YeneBid</div>
                         @endif
                         <div class="space-y-3 p-5">
                             <div class="flex items-start justify-between gap-3">

@@ -13,10 +13,10 @@ function platform_name(): string
     }
 
     if ($name === '') {
-        $name = (string) config('app.name', '5Santim');
+        $name = (string) config('app.name', 'YeneBid');
     }
 
-    return $name !== '' ? $name : '5Santim';
+    return $name !== '' ? $name : 'YeneBid';
 }
 
 function money(mixed $amount, ?string $currency = 'ETB'): string

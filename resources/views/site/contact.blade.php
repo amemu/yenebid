@@ -47,7 +47,7 @@
                     </span>
                     <span>
                         <span class="block font-bold group-hover:text-brand">Chat on Telegram</span>
-                        <span class="mt-0.5 block text-sm text-ink/55">Message 5Santim support</span>
+                        <span class="mt-0.5 block text-sm text-ink/55">Message YeneBid support</span>
                     </span>
                 </a>
                 <a class="card group flex items-center gap-4 p-5 hover:border-brand" href="tel:+251701662627">
@@ -67,7 +67,7 @@
                     <p class="mt-2 text-lg font-bold">{{ $officeAddress }}</p>
                 </div>
                 <iframe
-                    title="Map to 5Santim at Gulf Aziz Building, Bole"
+                    title="Map to YeneBid at Gulf Aziz Building, Bole"
                     class="aspect-[5/4] w-full border-0"
                     loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade"

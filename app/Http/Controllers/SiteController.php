@@ -269,7 +269,7 @@ class SiteController extends Controller
                 'title' => $auction->title,
                 'description' => Str::limit(strip_tags((string) ($auction->description ?: $auction->title)), 160, ''),
                 'image' => $auction->imageUrl(),
-                'keywords' => '5Santim, '.$auction->title.', lowest unique bid',
+                'keywords' => 'YeneBid, '.$auction->title.', lowest unique bid',
             ]),
             'auction' => $auction,
             'participation' => $participation,
@@ -433,6 +433,6 @@ class SiteController extends Controller
             'status' => 'open',
         ]);
 
-        return back()->with('success', 'Thanks. Your message was sent to 5Santim support.');
+        return back()->with('success', 'Thanks. Your message was sent to YeneBid support.');
     }
 }

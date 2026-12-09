@@ -6,12 +6,12 @@ self.addEventListener('push', (event) => {
         payload = { body: event.data ? event.data.text() : '' };
     }
 
-    const title = payload.title || '5Santim update';
+    const title = payload.title || 'YeneBid update';
     const options = {
         body: payload.body || '',
         icon: '/images/brand/favicon-64x64.png',
         badge: '/images/brand/favicon-64x64.png',
-        tag: payload.tag || `5santim-notification-${payload.id || 'update'}`,
+        tag: payload.tag || `yenebid-notification-${payload.id || 'update'}`,
         data: { url: payload.url || '/notifications' },
         renotify: false,
     };
@@ -20,7 +20,7 @@ self.addEventListener('push', (event) => {
         await self.registration.showNotification(title, options);
         const clients = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
         for (const client of clients) {
-            client.postMessage({ type: '5santim-push', payload });
+            client.postMessage({ type: 'yenebid-push', payload });
         }
     })());
 });

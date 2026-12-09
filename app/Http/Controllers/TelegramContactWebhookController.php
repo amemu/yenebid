@@ -61,14 +61,14 @@ class TelegramContactWebhookController extends Controller
 
         $challenge = TelegramRegistrationChallenge::verifyContact($senderId, $phone);
         if (! $challenge) {
-            $this->sendMessage($chatId, 'This Telegram phone verification link has expired. Return to 5Santim and start verification again.');
+            $this->sendMessage($chatId, 'This Telegram phone verification link has expired. Return to YeneBid and start verification again.');
 
             return response()->json(['ok' => true]);
         }
 
         $message = ($challenge['purpose'] ?? '') === 'profile_phone_change'
-            ? 'Phone verified. Return to 5Santim and save the matching number to continue changing your mobile number.'
-            : 'Phone verified. Return to the 5Santim registration page to finish creating your account.';
+            ? 'Phone verified. Return to YeneBid and save the matching number to continue changing your mobile number.'
+            : 'Phone verified. Return to the YeneBid registration page to finish creating your account.';
         $this->sendMessage($chatId, $message);
 
         return response()->json(['ok' => true]);
@@ -82,7 +82,7 @@ class TelegramContactWebhookController extends Controller
                 'reason' => 'missing_expired_or_already_used',
                 'challenge_reference' => substr(hash('sha256', $token), 0, 12),
             ]);
-            $this->sendMessage($chatId, 'This Telegram phone verification link is invalid or expired. Return to 5Santim and start verification again.');
+            $this->sendMessage($chatId, 'This Telegram phone verification link is invalid or expired. Return to YeneBid and start verification again.');
 
             return response()->json(['ok' => true]);
         }
@@ -91,7 +91,7 @@ class TelegramContactWebhookController extends Controller
                 'reason' => 'different_telegram_account',
                 'challenge_reference' => substr(hash('sha256', $token), 0, 12),
             ]);
-            $this->sendMessage($chatId, 'This verification was started for a different Telegram account. Switch to the Telegram account linked to your 5Santim profile and start verification again.');
+            $this->sendMessage($chatId, 'This verification was started for a different Telegram account. Switch to the Telegram account linked to your YeneBid profile and start verification again.');
 
             return response()->json(['ok' => true]);
         }
@@ -100,8 +100,8 @@ class TelegramContactWebhookController extends Controller
         $sent = $this->sendMessage(
             $chatId,
             $isProfileChange
-                ? 'To change your 5Santim mobile number, share the phone number linked to this Telegram account.'
-                : 'To finish registering with 5Santim, share the phone number linked to this Telegram account.',
+                ? 'To change your YeneBid mobile number, share the phone number linked to this Telegram account.'
+                : 'To finish registering with YeneBid, share the phone number linked to this Telegram account.',
             [
                 'keyboard' => [[[
                     'text' => 'Share my phone number',

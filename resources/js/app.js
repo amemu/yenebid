@@ -554,7 +554,7 @@ Alpine.data('fundWalletModal', (config) => ({
         }
         if (this.step === 'waiting') {
             if (this.selected?.driver === 'arifpay' && this.selectedInstitution?.payment_type === 'BOA') {
-                return 'Continue with the Bank of Abyssinia authorization flow and follow any bank approval prompt. 5Santim credits only after ArifPay verification.';
+                return 'Continue with the Bank of Abyssinia authorization flow and follow any bank approval prompt. YeneBid credits only after ArifPay verification.';
             }
             return 'Follow your wallet prompt. You will never be asked for a wallet PIN.';
         }
@@ -1809,14 +1809,14 @@ document.addEventListener('submit', async (event) => {
 
 function initWebPushControls() {
     const controls = [...document.querySelectorAll('[data-webpush-controls]')];
-    if (!controls.length || window.__5santimWebPushInitialized) return;
-    window.__5santimWebPushInitialized = true;
+    if (!controls.length || window.__yenebidWebPushInitialized) return;
+    window.__yenebidWebPushInitialized = true;
 
     const csrfToken = document.querySelector('meta[name="csrf-token"]')?.content || '';
     const publicKey = controls[0].dataset.vapidPublicKey || '';
     const userId = controls[0].dataset.userId || '';
     const buttons = controls.map((control) => control.querySelector('[data-webpush-button]')).filter(Boolean);
-    const markerKey = '5santim-webpush-subscription';
+    const markerKey = 'yenebid-webpush-subscription';
     const setUi = (label, hint, disabled = false, active = false) => {
         controls.forEach((control) => {
             const button = control.querySelector('[data-webpush-button]');
@@ -1896,7 +1896,7 @@ function initWebPushControls() {
                 await saveSubscription(subscription);
                 setUi('Disable', 'Push notifications are enabled on this device.', false, true);
             } else {
-                setUi('Enable', 'Enable browser permission to receive account updates. iPhone and iPad require adding 5Santim to the Home Screen.');
+                setUi('Enable', 'Enable browser permission to receive account updates. iPhone and iPad require adding YeneBid to the Home Screen.');
             }
         } catch {
             setUi('Enable', 'Could not set up notifications. Reload and check your browser settings.', false);
@@ -1954,7 +1954,7 @@ function initWebPushControls() {
     });
 
     navigator.serviceWorker.addEventListener('message', (event) => {
-        if (event.data?.type !== '5santim-push') return;
+        if (event.data?.type !== 'yenebid-push') return;
         const payload = event.data.payload || {};
         const unread = Math.max(0, Number(payload.unreadCount) || 0);
         document.querySelectorAll('[data-unread-notification-badge]').forEach((badge) => {
@@ -1986,7 +1986,7 @@ function initWebPushControls() {
             link.className = 'block border-b border-line/70 px-3.5 py-2.5 text-left hover:bg-brand-soft/50';
             const title = document.createElement('p');
             title.className = 'text-xs font-semibold leading-snug text-ink';
-            title.textContent = payload.title || '5Santim update';
+            title.textContent = payload.title || 'YeneBid update';
             const body = document.createElement('p');
             body.className = 'mt-0.5 line-clamp-2 text-[11px] leading-snug text-ink/55';
             body.textContent = payload.body || '';
@@ -2517,7 +2517,7 @@ function initNotificationPolling() {
         eyebrow.textContent = 'New notification';
         const title = document.createElement('strong');
         title.className = 'notification-toast__title';
-        title.textContent = notification.title || '5Santim update';
+        title.textContent = notification.title || 'YeneBid update';
         titleGroup.append(eyebrow, title);
 
         const close = document.createElement('button');

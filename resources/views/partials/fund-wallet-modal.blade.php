@@ -15,7 +15,7 @@
             'code' => $method->code,
             'name' => $method->name,
             'driver' => $method->driver,
-            'instructions' => \Illuminate\Support\Str::limit($method->instructions ?: 'Deposit to your 5Santim wallet', 90),
+            'instructions' => \Illuminate\Support\Str::limit($method->instructions ?: 'Deposit to your YeneBid wallet', 90),
             'fee_percent' => (string) $method->fee_percent,
             'fee_flat' => (string) $method->fee_flat,
         ])->values()),
@@ -169,7 +169,7 @@
                         <p class="text-sm text-ink/55">Deposit <span x-text="payment?.reference"></span> · <span x-text="selected?.driver === 'arifpay' ? 'ArifPay session' : 'StarPay bill'"></span> <span class="font-mono" x-text="payment?.provider_reference"></span></p>
                         <p class="text-sm font-semibold text-ink" x-show="payment?.charged_amount != null">Charged total: <span x-text="formatMoney(payment?.charged_amount)"></span></p>
                         <p class="text-xs text-ink/45" x-text="selectedInstitution?.name ? ('Wallet: ' + selectedInstitution.name) : ''"></p>
-                        <p class="text-xs text-ink/55" x-text="selected?.driver === 'arifpay' && selectedInstitution?.payment_type === 'BOA' ? 'If the bank page did not open, check status and contact support before retrying. Never share your wallet PIN.' : (selected?.driver === 'arifpay' ? 'The wallet provider will confirm the result. 5Santim will credit your wallet only after server-side verification.' : (payment?.initiation_type === 'REFERENCE' ? 'Give this bill reference to your bank or follow its bill-payment instructions.' : (payment?.initiation_type === 'USSD_PUSH' ? 'Approve the USSD request on your phone.' : (payment?.initiation_type === 'IN_APP_PUSH' ? 'Approve the payment request in your wallet app.' : 'Follow the provider prompt on your phone.'))))"></p>
+                        <p class="text-xs text-ink/55" x-text="selected?.driver === 'arifpay' && selectedInstitution?.payment_type === 'BOA' ? 'If the bank page did not open, check status and contact support before retrying. Never share your wallet PIN.' : (selected?.driver === 'arifpay' ? 'The wallet provider will confirm the result. YeneBid will credit your wallet only after server-side verification.' : (payment?.initiation_type === 'REFERENCE' ? 'Give this bill reference to your bank or follow its bill-payment instructions.' : (payment?.initiation_type === 'USSD_PUSH' ? 'Approve the USSD request on your phone.' : (payment?.initiation_type === 'IN_APP_PUSH' ? 'Approve the payment request in your wallet app.' : 'Follow the provider prompt on your phone.'))))"></p>
                         <p class="text-xs text-ink/50" x-show="pollBusy">Checking payment status…</p>
                         <p class="text-xs text-rose-700" x-show="pollError" x-text="pollError"></p>
                         <p class="text-sm text-rose-700" x-show="error" x-text="error"></p>

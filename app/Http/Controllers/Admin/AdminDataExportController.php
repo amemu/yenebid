@@ -49,7 +49,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new User,
-            '5santim-participants',
+            'yenebid-participants',
             'Participants',
             ['Role names', 'Available balance ETB', 'Bonus balance ETB', 'Address', 'Country'],
             fn (User $user): array => [
@@ -88,7 +88,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new Auction,
-            '5santim-auctions',
+            'yenebid-auctions',
             'Auctions',
             ['Category', 'Participants', 'Bids', 'Winner', 'Delivery status'],
             fn (Auction $auction): array => [
@@ -125,7 +125,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new Bid,
-            '5santim-bids',
+            'yenebid-bids',
             'Bids',
             ['Participant', 'Participant phone', 'Auction reference', 'Auction title'],
             fn (Bid $bid): array => [
@@ -160,7 +160,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new AuctionResult,
-            '5santim-results',
+            'yenebid-results',
             'Results',
             ['Auction reference', 'Auction title', 'Winner', 'Winner phone'],
             fn (AuctionResult $result): array => [
@@ -206,7 +206,7 @@ class AdminDataExportController extends Controller
             }
         })();
 
-        return $this->download('5santim-result-'.$result->id, 'Result details', $headers, $rows);
+        return $this->download('yenebid-result-'.$result->id, 'Result details', $headers, $rows);
     }
 
     public function wallets(Request $request): BinaryFileResponse
@@ -236,7 +236,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new Wallet,
-            '5santim-wallets',
+            'yenebid-wallets',
             'Wallets',
             ['Participant', 'Participant phone', 'Participant email'],
             fn (Wallet $wallet): array => [
@@ -269,7 +269,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new PaymentTransaction,
-            '5santim-payments',
+            'yenebid-payments',
             'Payments',
             ['Participant', 'Participant phone', 'Payment method'],
             fn (PaymentTransaction $payment): array => [
@@ -304,7 +304,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new AuctionSettlement,
-            '5santim-settlements',
+            'yenebid-settlements',
             'Settlements',
             ['Participant', 'Participant phone', 'Auction reference', 'Auction title', 'Payment method at handover', 'Payment reference', 'Recorded by'],
             fn (AuctionSettlement $settlement): array => [
@@ -344,7 +344,7 @@ class AdminDataExportController extends Controller
         return $this->exportModels(
             $query,
             new Delivery,
-            '5santim-deliveries',
+            'yenebid-deliveries',
             'Deliveries',
             ['Winner', 'Winner phone', 'Auction reference', 'Auction title', 'Settlement reference'],
             fn (Delivery $delivery): array => [

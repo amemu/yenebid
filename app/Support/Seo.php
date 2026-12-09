@@ -35,7 +35,7 @@ class Seo
             'title' => $title,
             'description' => Str::limit(strip_tags($description), 160, ''),
             'keywords' => $keywords,
-            'image' => $image !== '' ? $image : asset('images/brand/5santim-logo-color-400w.png'),
+            'image' => $image !== '' ? $image : asset('images/brand/favicon-64x64.png'),
             'canonical' => $canonical,
             'robots' => $robots,
             'site_name' => $siteName,
@@ -51,13 +51,13 @@ class Seo
             'title' => (string) SystemSetting::get('seo_default_title', platform_name().' · Lowest unique bid auctions'),
             'description' => (string) SystemSetting::get(
                 'seo_default_description',
-                '5Santim sealed lowest unique bid auctions in Ethiopia. Fund your ETB wallet, pay the entry fee, and win with the lowest unique bid.',
+                'YeneBid sealed lowest unique bid auctions in Ethiopia. Fund your ETB wallet, pay the entry fee, and win with the lowest unique bid.',
             ),
             'keywords' => (string) SystemSetting::get(
                 'seo_default_keywords',
-                '5Santim, lowest unique bid, auction Ethiopia, sealed bid, ETB wallet',
+                'YeneBid, lowest unique bid, auction Ethiopia, sealed bid, ETB wallet',
             ),
-            'image' => (string) SystemSetting::get('seo_default_image', asset('images/brand/5santim-logo-color-400w.png')),
+            'image' => (string) SystemSetting::get('seo_default_image', asset('images/brand/favicon-64x64.png')),
         ];
     }
 

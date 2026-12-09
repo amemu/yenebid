@@ -37,7 +37,7 @@
             'code' => $method->code,
             'name' => $method->name,
             'driver' => $method->driver,
-            'instructions' => \Illuminate\Support\Str::limit($method->instructions ?: 'Deposit to your 5Santim wallet', 90),
+            'instructions' => \Illuminate\Support\Str::limit($method->instructions ?: 'Deposit to your YeneBid wallet', 90),
             'fee_percent' => (string) $method->fee_percent,
             'fee_flat' => (string) $method->fee_flat,
         ])->values()),

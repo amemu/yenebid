@@ -196,7 +196,7 @@
                 </div>
                 <div class="md:col-span-2">
                     <label class="label">SEO keywords</label>
-                    <input class="field" name="seo_keywords" value="{{ old('seo_keywords', $content->seo_keywords) }}" maxlength="500" placeholder="5Santim, auction, Ethiopia">
+                    <input class="field" name="seo_keywords" value="{{ old('seo_keywords', $content->seo_keywords) }}" maxlength="500" placeholder="YeneBid, auction, Ethiopia">
                 </div>
                 <div class="md:col-span-2">
                     <label class="label">SEO keywords · Amharic</label>

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>5Santim Item Receiving Note</title>
+    <title>YeneBid Item Receiving Note</title>
     <style>
         @page { margin: 25px 30px; }
         body { font-family: DejaVu Sans, sans-serif; color: #211a30; font-size: 9px; line-height: 1.4; }
@@ -31,11 +31,7 @@
     <table class="top">
         <tr>
             <td style="width: 58%; border: 0; padding: 0;">
-                @if ($logoDataUri)
-                    <img class="logo" src="{{ $logoDataUri }}" alt="5Santim">
-                @else
-                    <strong style="color:#3e2d69;font-size:18px;">5Santim</strong>
-                @endif
+                <strong style="color:#ffffff;font-size:22px;letter-spacing:0.08em;font-family:DejaVu Sans, sans-serif;">YENEBID</strong>
                 <div class="title">Item Receiving Note</div>
                 <div class="subtitle">Official record of a winning auction item handover</div>
             </td>
@@ -93,7 +89,7 @@
                 <table class="signatures">
                     <tr>
                         <td><div class="line">Winner signature</div></td>
-                        <td><div class="line">5Santim administrator</div></td>
+                        <td><div class="line">YeneBid administrator</div></td>
                     </tr>
                 </table>
             </td>
@@ -107,6 +103,6 @@
         </tr>
     </table>
 
-    <div class="footer">5Santim · This document is available only to the verified winner of this published result. QR code contains the winning bid reference.</div>
+    <div class="footer">YeneBid · This document is available only to the verified winner of this published result. QR code contains the winning bid reference.</div>
 </body>
 </html>

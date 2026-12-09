@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="manifest" href="{{ asset('site.webmanifest') }}">
-    <title>{{ $title ?? 'Administration' }} · {{ $platformName ?? '5Santim' }}</title>
+    <title>{{ $title ?? 'Administration' }} · {{ $platformName ?? 'YeneBid' }}</title>
     <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('images/brand/favicon-64x64.png') }}">
     <link rel="shortcut icon" href="{{ asset('images/brand/favicon-64x64.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/brand/favicon-64x64.png') }}">
@@ -17,8 +17,8 @@
     <div class="min-h-screen lg:grid lg:grid-cols-[280px_1fr]">
         <aside class="bg-brand text-indigo-100" :class="open ? 'block' : 'hidden lg:block'">
             <div class="flex items-center justify-between px-5 py-6">
-                <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-3">
-                    <img src="{{ asset('images/brand/5santim-logo-reversed-400w.png') }}" alt="{{ $platformName ?? '5Santim' }}" class="h-9 w-auto max-w-[170px] object-contain">
+                <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-3" aria-label="{{ $platformName ?? 'YeneBid' }}">
+                    @include('partials.brand-mark', ['variant' => 'reversed', 'size' => 'md'])
                 </a>
                 <button class="lg:hidden" type="button" @click="open = false">Close</button>
             </div>

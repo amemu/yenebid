@@ -17,7 +17,7 @@ class CmsTranslationSeeder extends Seeder
                 'group' => 'page',
                 'title' => 'Terms and conditions',
                 'body' => $this->englishTerms(),
-                'seo_title' => '5Santim Auction Terms and Conditions',
+                'seo_title' => 'YeneBid Auction Terms and Conditions',
                 'sort_order' => 3,
                 'is_published' => true,
             ],
@@ -25,9 +25,9 @@ class CmsTranslationSeeder extends Seeder
         $this->fillMissing($terms, [
             'title_am' => 'የጨረታ ውሎች እና ሁኔታዎች',
             'body_am' => $this->translatedTerms(),
-            'seo_title_am' => 'የ5Santim የጨረታ ውሎች እና ሁኔታዎች',
-            'seo_description_am' => 'በ5Santim ዝቅተኛ ልዩ ጨረታዎች፣ የመግቢያ ክፍያዎች፣ በርክክብ ጊዜ የአሸናፊነት ክፍያ እና ፍትሃዊ ጨዋታ ላይ የሚመለከቱ ውሎች።',
-            'seo_keywords_am' => '5Santim ውሎች፣ የጨረታ ውሎች፣ ኢትዮጵያ፣ የመሳተፊያ ክፍያ',
+            'seo_title_am' => 'የYeneBid የጨረታ ውሎች እና ሁኔታዎች',
+            'seo_description_am' => 'በYeneBid ዝቅተኛ ልዩ ጨረታዎች፣ የመግቢያ ክፍያዎች፣ በርክክብ ጊዜ የአሸናፊነት ክፍያ እና ፍትሃዊ ጨዋታ ላይ የሚመለከቱ ውሎች።',
+            'seo_keywords_am' => 'YeneBid ውሎች፣ የጨረታ ውሎች፣ ኢትዮጵያ፣ የመሳተፊያ ክፍያ',
         ]);
 
         $help = Content::query()->firstOrCreate(
@@ -36,7 +36,7 @@ class CmsTranslationSeeder extends Seeder
                 'group' => 'page',
                 'title' => 'Help Center',
                 'body' => File::get(database_path('seeders/data/help-center.html')),
-                'seo_title' => '5Santim Help Center — wallet, bids, winners & support',
+                'seo_title' => 'YeneBid Help Center — wallet, bids, winners & support',
                 'sort_order' => 2,
                 'is_published' => true,
             ],
@@ -44,9 +44,9 @@ class CmsTranslationSeeder extends Seeder
         $this->fillMissing($help, [
             'title_am' => 'የእርዳታ ማዕከል',
             'body_am' => File::get(database_path('seeders/data/help-center.am.html')),
-            'seo_title_am' => 'የ5Santim የእርዳታ ማዕከል — ቦርሳ፣ ጨረታ፣ አሸናፊዎች እና ድጋፍ',
-            'seo_description_am' => 'ስለ 5Santim ተቀማጭ፣ የታሸገ ጨረታ፣ ውጤት፣ ዕቃ መሰብሰብ፣ የአካውንት ደህንነት እና ድጋፍ ዝርዝር መመሪያ።',
-            'seo_keywords_am' => '5Santim እርዳታ፣ የቦርሳ ተቀማጭ፣ የጨረታ ድጋፍ፣ ኢትዮጵያ',
+            'seo_title_am' => 'የYeneBid የእርዳታ ማዕከል — ቦርሳ፣ ጨረታ፣ አሸናፊዎች እና ድጋፍ',
+            'seo_description_am' => 'ስለ YeneBid ተቀማጭ፣ የታሸገ ጨረታ፣ ውጤት፣ ዕቃ መሰብሰብ፣ የአካውንት ደህንነት እና ድጋፍ ዝርዝር መመሪያ።',
+            'seo_keywords_am' => 'YeneBid እርዳታ፣ የቦርሳ ተቀማጭ፣ የጨረታ ድጋፍ፣ ኢትዮጵያ',
         ]);
 
         $home = Content::query()->firstOrCreate(
@@ -62,9 +62,9 @@ class CmsTranslationSeeder extends Seeder
         $this->fillMissing($home, [
             'title_am' => 'በዝቅተኛው ልዩ ጨረታ ያሸንፉ',
             'body_am' => 'የታሸገ ጨረታ ለማቅረብ የታተመውን የመግቢያ ክፍያ ብቻ ይክፈሉ። ካሸነፉ ዕቃውን ሲረከቡ የማሸነፊያውን መጠን ለአስተዳዳሪ ይክፈሉ።',
-            'seo_title_am' => '5Santim · በኢትዮጵያ ዝቅተኛ ልዩ ጨረታዎች',
-            'seo_description_am' => 'በ5Santim የመግቢያ ክፍያውን ብቻ ይክፈሉ። ካሸነፉ የማሸነፊያ መጠኑን በርክክብ ጊዜ ይክፈሉ።',
-            'seo_keywords_am' => '5Santim፣ ዝቅተኛ ልዩ ጨረታ፣ ኢትዮጵያ፣ ETB ቦርሳ',
+            'seo_title_am' => 'YeneBid · በኢትዮጵያ ዝቅተኛ ልዩ ጨረታዎች',
+            'seo_description_am' => 'በYeneBid የመግቢያ ክፍያውን ብቻ ይክፈሉ። ካሸነፉ የማሸነፊያ መጠኑን በርክክብ ጊዜ ይክፈሉ።',
+            'seo_keywords_am' => 'YeneBid፣ ዝቅተኛ ልዩ ጨረታ፣ ኢትዮጵያ፣ ETB ቦርሳ',
         ]);
 
         $this->seedSteps();
@@ -75,7 +75,7 @@ class CmsTranslationSeeder extends Seeder
     private function englishTerms(): string
     {
         $terms = File::get(database_path('seeders/data/terms.html'));
-        $supportEmail = (string) SystemSetting::get('support_email', 'support@5santim.com');
+        $supportEmail = (string) SystemSetting::get('support_email', 'support@yenebid.com');
         $supportPhone = (string) SystemSetting::get('support_phone', '+251911000000');
         $office = (string) SystemSetting::get('office_address', 'Bole, Addis Ababa, Ethiopia');
 
@@ -113,7 +113,7 @@ class CmsTranslationSeeder extends Seeder
     private function translatedTerms(): string
     {
         $terms = File::get(database_path('seeders/data/terms.am.html'));
-        $supportEmail = (string) SystemSetting::get('support_email', 'support@5santim.com');
+        $supportEmail = (string) SystemSetting::get('support_email', 'support@yenebid.com');
         $supportPhone = (string) SystemSetting::get('support_phone', '+251911000000');
         $office = (string) SystemSetting::get('office_address', 'Bole, Addis Ababa, Ethiopia');
 
@@ -207,8 +207,8 @@ class CmsTranslationSeeder extends Seeder
                 'group' => 'page',
                 'title' => 'Bonuses and rewards',
                 'body' => 'Explore welcome, loyalty, and qualifying deposit bonuses. Bonus balances are separate from cash and can be used for bidding only.',
-                'seo_title' => '5Santim bonuses and rewards',
-                'seo_description' => 'See current 5Santim welcome, loyalty, and deposit bonus rules.',
+                'seo_title' => 'YeneBid bonuses and rewards',
+                'seo_description' => 'See current YeneBid welcome, loyalty, and deposit bonus rules.',
                 'sort_order' => 6,
                 'is_published' => true,
             ],
@@ -218,10 +218,10 @@ class CmsTranslationSeeder extends Seeder
             'body_am' => 'የእንኳን ደህና መጡ፣ የታማኝነት እና ብቁ የተቀማጭ ቦነሶችን ይመልከቱ። የቦነስ ሂሳብ ከጥሬ ሂሳብ የተለየ ሲሆን ለጨረታ ብቻ ይጠቅማል።',
             'cta_label_en' => 'Open wallet',
             'cta_label_am' => 'ቦርሳዎን ይክፈቱ',
-            'seo_title' => '5Santim bonuses and rewards',
-            'seo_description' => 'Learn about current 5Santim welcome, loyalty, and deposit bonus rules.',
-            'seo_title_am' => 'የ5Santim ቦነሶች እና ሽልማቶች',
-            'seo_description_am' => 'የ5Santim የእንኳን ደህና መጡ፣ የታማኝነት እና የተቀማጭ ቦነስ ደንቦችን ይመልከቱ።',
+            'seo_title' => 'YeneBid bonuses and rewards',
+            'seo_description' => 'Learn about current YeneBid welcome, loyalty, and deposit bonus rules.',
+            'seo_title_am' => 'የYeneBid ቦነሶች እና ሽልማቶች',
+            'seo_description_am' => 'የYeneBid የእንኳን ደህና መጡ፣ የታማኝነት እና የተቀማጭ ቦነስ ደንቦችን ይመልከቱ።',
         ]);
 
         $faqs = [

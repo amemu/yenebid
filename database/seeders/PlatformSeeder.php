@@ -30,7 +30,7 @@ class PlatformSeeder extends Seeder
         $admin = User::query()->updateOrCreate(
             ['phone' => '+251911645867'],
             [
-                'name' => '5Santim Administrator',
+                'name' => 'YeneBid Administrator',
                 'username' => null,
                 'email' => null,
                 'password' => Hash::make('123456'),
@@ -90,10 +90,10 @@ class PlatformSeeder extends Seeder
         SystemSetting::put('telegram_login_widget', false, 'bool', 'telegram', 'Enable Telegram Login Widget on login/register');
         SystemSetting::put('telegram_bot_username', '', 'string', 'telegram', 'Telegram bot username (without @)');
         SystemSetting::put('telegram_bot_token', '', 'string', 'telegram', 'Telegram bot token (Login Widget verification)');
-        SystemSetting::put('support_email', 'support@santim.test', 'string', 'support', 'Support email');
+        SystemSetting::put('support_email', 'support@yenebid.test', 'string', 'support', 'Support email');
         SystemSetting::put('support_phone', '+251911000000', 'string', 'support', 'Support phone');
-        SystemSetting::put('bank_transfer_instructions', 'Transfer to the 5Santim merchant account and keep the bank reference for verification.', 'string', 'payments', 'Bank transfer instructions');
-        SystemSetting::put('platform_name', '5Santim', 'string', 'general', 'Platform name');
+        SystemSetting::put('bank_transfer_instructions', 'Transfer to the YeneBid merchant account and keep the bank reference for verification.', 'string', 'payments', 'Bank transfer instructions');
+        SystemSetting::put('platform_name', 'YeneBid', 'string', 'general', 'Platform name');
         SystemSetting::put('default_currency', 'ETB', 'string', 'general', 'Default currency');
         SystemSetting::put('contact_telegram', 'https://t.me/santim', 'string', 'contact', 'Telegram chat link');
         SystemSetting::put('contact_whatsapp', 'https://wa.me/251911000000', 'string', 'contact', 'WhatsApp chat link');
@@ -150,7 +150,7 @@ class PlatformSeeder extends Seeder
                 'group' => 'page',
                 'slug' => 'contact',
                 'title' => 'Contact us',
-                'body' => 'Reach 5Santim for wallet help, auction questions, or pickup support. Use the form, Telegram, or WhatsApp — we respond during business hours in Addis Ababa.',
+                'body' => 'Reach YeneBid for wallet help, auction questions, or pickup support. Use the form, Telegram, or WhatsApp — we respond during business hours in Addis Ababa.',
                 'sort_order' => 5,
             ],
             [
@@ -225,7 +225,7 @@ class PlatformSeeder extends Seeder
             [
                 'title' => 'Flagship smartphone sealed auction',
                 'slug' => 'flagship-smartphone-sealed-auction',
-                'description' => 'Factory-sealed flagship smartphone. Winner pays only the lowest unique bid through the 5Santim wallet after results are published.',
+                'description' => 'Factory-sealed flagship smartphone. Winner pays only the lowest unique bid through the YeneBid wallet after results are published.',
                 'estimated_value' => '45000.00',
                 'min_bid' => '1.00',
                 'max_bid' => '500.00',

@@ -409,7 +409,7 @@ class BonusController extends Controller
 
         return response()->download(
             $path,
-            '5santim-bonus-report-'.now()->format('Y-m-d').'.xlsx',
+            'yenebid-bonus-report-'.now()->format('Y-m-d').'.xlsx',
             ['Content-Type' => 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'],
         )->deleteFileAfterSend(true);
     }
@@ -447,7 +447,7 @@ class BonusController extends Controller
                 }
             });
             fclose($out);
-        }, '5santim-bonus-report.csv', ['Content-Type' => 'text/csv; charset=UTF-8']);
+        }, 'yenebid-bonus-report.csv', ['Content-Type' => 'text/csv; charset=UTF-8']);
     }
 
     /**

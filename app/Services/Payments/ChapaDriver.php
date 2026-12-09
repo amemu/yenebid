@@ -36,7 +36,7 @@ class ChapaDriver implements PaymentDriver
                 'callback_url' => route('payments.chapa.webhook'),
                 'return_url' => route('wallet.deposits.return', $payment),
                 'customization' => [
-                    'title' => '5Santim wallet',
+                    'title' => 'YeneBid wallet',
                     'description' => 'Wallet deposit '.$payment->reference,
                 ],
             ]);

@@ -45,7 +45,7 @@ class VerificationService
         $this->notifications->send(
             $user,
             'email_verification',
-            'Verify your 5Santim email',
+            'Verify your YeneBid email',
             'Confirm your email address to activate your account. You cannot join an auction until this is done.',
             $url,
         );
@@ -139,12 +139,12 @@ class VerificationService
 
         if (! $this->sendTelegramCode(
             $user,
-            'Your 5Santim sign-in code is '.$code.'. It expires in 10 minutes. If you did not try to sign in, reset your password.',
+            'Your YeneBid sign-in code is '.$code.'. It expires in 10 minutes. If you did not try to sign in, reset your password.',
         )) {
             $this->notifications->send(
                 $user,
                 'two_factor',
-                'Your 5Santim sign-in code',
+                'Your YeneBid sign-in code',
                 'Your sign-in code is '.$code.'. It expires in 10 minutes. If you did not try to sign in, reset your password.',
             );
         }
@@ -175,12 +175,12 @@ class VerificationService
             return $this->sms->isReady() && $this->sms->send($user->phone, $this->smsOtpMessage($code));
         }
 
-        return $this->sendTelegramCode($user, 'Your 5Santim password reset code is '.$code.'. It expires in 15 minutes.');
+        return $this->sendTelegramCode($user, 'Your YeneBid password reset code is '.$code.'. It expires in 15 minutes.');
     }
 
     private function smsOtpMessage(string $code): string
     {
-        return 'Welcome to 5Santim! OTP code is '.$code.". Bid low, win big.\nCheck https://5santim.com\nhttps://t.me/santim_eth";
+        return 'Welcome to YeneBid! OTP code is '.$code.". Bid low, win big.\nCheck https://yenebid.com\nhttps://t.me/santim_eth";
     }
 
     private function sendTelegramCode(User $user, string $message): bool

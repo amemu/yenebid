@@ -62,7 +62,7 @@ class User extends Authenticatable
         app(NotificationService::class)->send(
             $this,
             'password_reset',
-            'Reset your 5Santim password',
+            'Reset your YeneBid password',
             'Use the link in this email to choose a new password. If you did not request a reset, you can ignore this message.',
             url(route('password.reset', ['token' => $token, 'email' => $this->email], false)),
         );

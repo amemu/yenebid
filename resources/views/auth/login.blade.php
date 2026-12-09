@@ -7,10 +7,10 @@
                 <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-amber-100 text-2xl text-amber-800" aria-hidden="true">!</div>
                 <h2 id="telegram-unlinked-title" class="text-xl font-extrabold text-ink">Telegram account not linked yet</h2>
                 <p id="telegram-unlinked-description" class="mt-2 text-sm leading-6 text-ink/65">
-                    We couldn’t find a 5Santim account connected to this Telegram profile. Create an account first, then use Telegram to sign in.
+                    We couldn’t find a YeneBid account connected to this Telegram profile. Create an account first, then use Telegram to sign in.
                 </p>
                 <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-                    <a class="btn btn-primary flex-1" href="{{ route('register') }}">Register for 5Santim</a>
+                    <a class="btn btn-primary flex-1" href="{{ route('register') }}">Register for YeneBid</a>
                     <a class="btn btn-ghost flex-1" href="{{ route('login') }}">Back to login</a>
                 </div>
             </div>

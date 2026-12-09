@@ -775,7 +775,7 @@ class AccountController extends Controller
             }
 
             return redirect()->route('dashboard')
-                ->with('success', ($this->verification->usesSmsOtp() ? 'SMS' : 'Telegram').' OTP confirmed. Welcome to your 5Santim dashboard.');
+                ->with('success', ($this->verification->usesSmsOtp() ? 'SMS' : 'Telegram').' OTP confirmed. Welcome to your YeneBid dashboard.');
         }
 
         $message = $this->verification->usesSmsOtp()
