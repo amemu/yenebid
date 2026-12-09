@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Lounge chair">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M340 470 C420 280, 780 280, 860 470 L820 520 L380 520 Z" fill="#312e81"/>
+  <rect x="390" y="520" width="40" height="120" fill="#1c1917"/>
+  <rect x="770" y="520" width="40" height="120" fill="#1c1917"/>
+  <text x="80" y="100" fill="#064e3b" font-family="Georgia, serif" font-size="42">Home &amp; Living</text>
+</svg>

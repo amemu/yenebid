@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Smartphone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="470" y="140" width="260" height="520" rx="36" fill="#f8fafc"/>
+  <rect x="490" y="180" width="220" height="420" rx="12" fill="#0f172a"/>
+  <circle cx="600" cy="620" r="18" fill="#cbd5e1"/>
+  <text x="80" y="100" fill="#a5b4fc" font-family="Georgia, serif" font-size="42">Electronics</text>
+</svg>

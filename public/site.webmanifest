@@ -1,0 +1,17 @@
+{
+  "name": "5Santim",
+  "short_name": "5Santim",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5fb",
+  "theme_color": "#3e2d69",
+  "icons": [
+    {
+      "src": "/images/brand/favicon-64x64.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
